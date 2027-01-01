@@ -8,6 +8,6 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - run: pip install pytest ruff
+      - run: pip install rank-bm25 pytest ruff
       - run: ruff check .
       - run: pytest -q
